@@ -31,7 +31,7 @@ The game provides hints to help the player find the correct number.
 
 ## 📷 Screenshot
 
-<!-- Add your project screenshot here -->
+![Guess the Number Preview](screenshots/game-preview.png)
 
 ## 👨‍💻 Author
 
