@@ -1,10 +1,10 @@
 # 🎯 Guess the Number
 
-A simple number guessing game built with Python.
+A simple number guessing game built with Html, Css and Javascript.
 
 ## 📌 About the Project
 
-Guess the Number is a beginner-friendly Python project in which the player tries to guess a randomly generated number within a limited number of attempts.
+Guess the Number is a beginner-friendly Javascript project in which the player tries to guess a randomly generated number within a limited number of attempts.
 
 The game provides hints to help the player find the correct number.
 
