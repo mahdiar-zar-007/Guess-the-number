@@ -29,9 +29,6 @@ The game provides hints to help the player find the correct number.
 - Css
 - Javascript
 
-## 📷 Screenshot
-
-![Guess the Number Preview](screenshots/game-preview.png)
 
 ## 👨‍💻 Author
 
